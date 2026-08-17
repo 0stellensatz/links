@@ -111,9 +111,3 @@
     url: "https://q.uiver.app"
     description: "Draw commutative diagrams and export them to LaTeX."
 
-- heading: "Institutes"
-  links:
-  - title: "Research Institute for Mathematical Sciences, Kyoto University"
-    url: "https://www.kurims.kyoto-u.ac.jp/en/"
-  - title: "Kavli Institute for the Physics and Mathematics of the Universe, The University of Tokyo"
-    url: "https://www.ipmu.jp/en"
