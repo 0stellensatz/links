@@ -51,6 +51,9 @@
   - title: "Cubical Agda"
     url: "https://github.com/agda/cubical"
     description: "Standard library for cubical type theory in Agda."
+  - title: "agda-unimath"
+    url: "https://unimath.github.io/agda-unimath/"
+    description: "Library of univalent mathematics formalized in Agda."
 
 - heading: "Isabelle"
   links:
