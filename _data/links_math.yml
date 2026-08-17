@@ -111,3 +111,8 @@
     url: "https://q.uiver.app"
     description: "Draw commutative diagrams and export them to LaTeX."
 
+- heading: "Conferences"
+  links:
+  - title: "Mathmeetings.net"
+    url: "https://mathmeetings.net/"
+    description: "Listing of mathematics conferences, workshops, and seminars."
