@@ -3,7 +3,7 @@
 
 <ul>
 {% for link in section.links %}
-<li><a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.title }}</a>{% if link.description and link.description != "" %} - {{ link.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}</li>
+<li><a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.title }}</a>{% if link.description and link.description != "" %} — {{ link.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}</li>
 {% endfor %}
 </ul>
 {% endfor %}
