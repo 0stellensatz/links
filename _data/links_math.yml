@@ -68,6 +68,9 @@
   - title: "The Stacks Project"
     url: "https://stacks.math.columbia.edu/"
     description: "Comprehensive reference for algebraic geometry."
+  - title: "Banana Space (香蕉空间)"
+    url: "https://www.bananaspace.org/wiki/%E9%A6%96%E9%A1%B5"
+    description: "Chinese-language mathematics wiki, written textbook-style."
   - title: "ProofWiki"
     url: "https://proofwiki.org/wiki/Main_Page"
     description: "Collaborative mathematics encyclopedia."
@@ -116,3 +119,12 @@
   - title: "Mathmeetings.net"
     url: "https://mathmeetings.net/"
     description: "Listing of mathematics conferences, workshops, and seminars."
+
+- heading: "Long Lists"
+  links:
+  - title: "Teach Yourself Logic: The Study Guide and Book Notes"
+    url: "https://logicmatters.net/tyl/"
+  - title: "Book recommendation: introduction to model theory"
+    url: "https://mathoverflow.net/questions/472787/book-recommendation-introduction-to-model-theory"
+  - title: "Best algebraic geometry textbook? (other than Hartshorne)"
+    url: "https://mathoverflow.net/questions/2446/best-algebraic-geometry-textbook-other-than-hartshorne"
